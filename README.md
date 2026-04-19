@@ -1,5 +1,12 @@
 # Phase-Lifted Thouless Pump Memory Law
 
+
+<!-- HERO_ANIMATION:BEGIN -->
+![Phase-lifted Thouless pump memory law](images/phase_lifted_thouless_pump.gif)
+
+_Hero animation: **Phase-lifted Thouless pump memory law**. [Download high-resolution MP4](images/phase_lifted_thouless_pump.mp4)._
+<!-- HERO_ANIMATION:END -->
+
 **ID:** `eq-phase-lifted-thouless-pump-memory-law`  
 **Tier:** derived  
 **Score:** 79  
